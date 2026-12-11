@@ -14,7 +14,8 @@
     <meta property="og:title" content="PrimateBench: A Multi-Species Video Benchmark for Fine-Grained Primate Behavior Understanding">
     <meta property="og:description" content="A multi-species video benchmark for fine-grained primate behavior understanding.">
     <meta property="og:url" content="https://dahlian00.github.io/PrimateBenchPage/">
-    <meta name="twitter:card" content="summary">
+    <meta property="og:image" content="https://dahlian00.github.io/PrimateBenchPage/static/images/fig1_overview.png">
+    <meta name="twitter:card" content="summary_large_image">
 
     <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
 
@@ -78,15 +79,17 @@
         </h1>
         <div class="is-size-5 publication-authors">
           <br>
-          <span class="author-block">Risa Shinoda,</span>
-          <span class="author-block">Yumi Yamanashi,</span>
-          <span class="author-block">Nakamasa Inoue,</span>
-          <span class="author-block">Nobuaki Yoshida,</span>
-          <span class="author-block">Satoshi Hirata,</span>
-          <span class="author-block">Yoichi Sato</span>
+          <span class="author-block">Risa Shinoda<sup>1,&lowast;</sup>,</span>
+          <span class="author-block">Yumi Yamanashi<sup>2,&lowast;</sup>,</span>
+          <span class="author-block">Nakamasa Inoue<sup>3</sup>,</span>
+          <span class="author-block">Nobuaki Yoshida<sup>4,5</sup>,</span>
+          <span class="author-block">Satoshi Hirata<sup>4</sup>,</span>
+          <span class="author-block">Yoichi Sato<sup>1</sup></span>
         </div>
         <div class="is-size-6 has-text-centered mt-3">
-          <p>Affiliation &mdash; TBD</p>
+          <p><sup>1</sup>The University of Tokyo &emsp; <sup>2</sup>Kyoto City Zoo &emsp; <sup>3</sup>Institute of Science Tokyo</p>
+          <p><sup>4</sup>Kyoto University &emsp; <sup>5</sup>ASTEM RI/KYOTO</p>
+          <p class="is-size-7">&lowast;Equal contribution.</p>
         </div>
       </div>
       <div class="column has-text-centered">
@@ -116,6 +119,19 @@
             </a>
           </span>
         </div>
+      </div>
+    </section>
+
+    <section class="hero teaser">
+      <div class="container is-max-widescreen has-text-centered">
+        <img src="static/images/fig1_overview.png" alt="PrimateBench overview: fine-grained, multi-label behavior annotations with bounding boxes across seven primate species (Mandrill, Ring-tailed Lemur, Gorilla, Rhesus Macaque, Slow Loris, Capuchin Monkey, Chimpanzee)" style="width: 100%; max-width: 1200px;">
+        <p class="content" style="margin-top: 1.5em;">
+          PrimateBench provides fine-grained, multi-label behavior annotations across seven
+          primate species, capturing diverse behaviors. PrimateBench contains dense
+          individual-level spatial and temporal annotations spanning over 10 hours of video, 1.16
+          million bounding boxes. Our dataset comprises 39 fine-grained behavior categories
+          annotated under the supervision of primate researchers.
+        </p>
       </div>
     </section>
 
@@ -180,7 +196,46 @@
       <div class="container is-max-widescreen">
         <div class="columns is-centered has-text-centered">
           <div class="column is-four-fifths">
-            <p class="content has-text-centered">Coming soon.</p>
+            <div class="columns is-mobile is-multiline has-text-centered stat-row">
+              <div class="column">
+                <p class="title is-3">7</p>
+                <p class="subtitle is-6">Primate Species</p>
+              </div>
+              <div class="column">
+                <p class="title is-3">542</p>
+                <p class="subtitle is-6">Annotated Video Clips</p>
+              </div>
+              <div class="column">
+                <p class="title is-3">39</p>
+                <p class="subtitle is-6">Fine-Grained Behavior Categories</p>
+              </div>
+              <div class="column">
+                <p class="title is-3">1.16M</p>
+                <p class="subtitle is-6">Bounding Boxes</p>
+              </div>
+              <div class="column">
+                <p class="title is-3">7,803</p>
+                <p class="subtitle is-6">Behavior Segments</p>
+              </div>
+              <div class="column">
+                <p class="title is-3">10+ hrs</p>
+                <p class="subtitle is-6">Annotated Video</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="columns is-centered has-text-centered" style="margin-top: 2vh;">
+          <div class="column is-full">
+            <img src="static/images/dataset_stats.png" alt="PrimateBench dataset statistics: total action-annotated frames per species (Chimpanzee, Gorilla, Mandrill, Rhesus, Lemur, Capuchin, Slow Loris) and mean segment duration per coarse behavioral category (Agonistic, Feeding, Locomotion, Exploring, Inactive, Maintenance, Social, Abnormal repetitive, Solitary)" style="max-width: 100%; width: 100%;">
+            <p class="content" style="margin-top: 1em;">
+              (a) Total number of action-annotated frames for each primate species. (b) Mean
+              duration of annotated behavior segments for each coarse behavioral category. The
+              distribution of fine-grained behavior segments is highly long-tailed: common
+              behaviors such as horizontal walking, stationary behavior, and feeding occur
+              frequently, while many social or species-specific behaviors appear substantially
+              less often.
+            </p>
           </div>
         </div>
       </div>
@@ -191,7 +246,18 @@
         <div class="columns is-centered has-text-centered">
           <div class="column is-four-fifths">
             <h2 class="title is-3">Examples</h2>
-            <p class="content has-text-centered">Coming soon.</p>
+          </div>
+        </div>
+        <div class="columns is-centered">
+          <div class="column is-four-fifths">
+            <div class="content has-text-centered">
+              <img src="static/images/fig5_examples.png" alt="Examples of individual-level spatiotemporal behavior annotations in PrimateBench: four mandrill video frames with numbered bounding boxes and behavior labels, alongside a timeline showing each individual's behavior sequence over 45 seconds, color-coded by Feeding, Locomotion, Agonistic, Social, and Inactive" style="max-width: 100%; width: 100%;">
+              <p class="content" style="margin-top: 1em;">
+                Each visible individual is assigned a bounding box and temporally dense multi-label
+                behavior annotations. Fine-grained behaviors are shown together with their
+                corresponding coarse behavioral categories.
+              </p>
+            </div>
           </div>
         </div>
       </div>
@@ -206,8 +272,18 @@
     <section class="section">
       <div class="container">
         <div class="columns is-centered has-text-centered">
-          <div class="column is-four-fifths">
-            <p class="content has-text-centered">Coming soon.</p>
+          <div class="column is-full">
+            <div class="content has-text-centered">
+              <img src="static/images/table4_results.png" alt="Table 4: multi-label behavior classification on PrimateBench, reporting fine-grained and coarse-grained mAP (percent) for MViTv2, VideoMAE, InternVideo2, SlowFast, V-JEPA (frozen), and PriVi (frozen) across Rhesus, Slow Loris, Capuchin, Gorilla, Mandrill, Lemur, Chimpanzee, and the average" class="center" style="max-width: 100%;">
+              <p class="content" style="margin-top: 1em;">
+                Multi-label behavior classification on PrimateBench (fine-grained / coarse-grained
+                mAP, %). InternVideo2 achieves the highest average performance at both the
+                fine-grained and coarse-grained levels (38.5% / 48.7%). PriVi, a primate-specific
+                video-pretrained model, improves the average fine-grained mAP over its V-JEPA
+                backbone from 33.7% to 35.6%, suggesting benefits from primate-specific video
+                pretraining.
+              </p>
+            </div>
           </div>
         </div>
       </div>
